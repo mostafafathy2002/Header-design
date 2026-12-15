@@ -37,11 +37,15 @@ nav ul li{
     margin: 0 20px;
 }
 nav ul li a{
-    padding: 7px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 10px 18px;
     background: #04553f;
     text-decoration: none;
     color: #fff;
-    border-radius: 18px;
+    border-radius: 22px;
 
 }
 nav ul li a:hover{
@@ -142,4 +146,76 @@ button span{
 }
 .on{
     opacity: 3.5;
+}
+
+@media (max-width: 760px) {
+    nav {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 16px 5%;
+    }
+
+    nav .menu {
+        width: 22px;
+        margin-right: 10px;
+    }
+
+    nav .logo {
+        width: 100px;
+    }
+
+    nav ul {
+        order: 3;
+        flex: 1 0 100%;
+        width: 100%;
+        text-align: center;
+    }
+
+    nav ul li {
+        margin: 4px 4px;
+    }
+
+    nav ul li a {
+        padding: 8px 14px;
+        font-size: 14px;
+        min-height: 44px;
+    }
+
+    .lamp-container {
+        position: relative;
+        top: 0;
+        left: 0;
+        width: 130px;
+        margin: 16px auto 0;
+    }
+
+    .light {
+        width: 300px;
+    }
+
+    .text-container {
+        max-width: none;
+        margin: 24px 0 0;
+        padding: 0 6% 40px;
+    }
+
+    .text-container h1 {
+        font-size: 40px;
+    }
+
+    .text-container a {
+        padding: 12px 26px;
+        font-size: 16px;
+    }
+
+    .control {
+        margin-top: 40px;
+        justify-content: space-between;
+    }
+
+    .control .line {
+        width: auto;
+        flex: 1;
+        margin: 0 12px;
+    }
 }
